@@ -158,7 +158,8 @@
       line-height: 1.1;
     }
 
-    .about-copy {
+    .about-copy,
+    .data-copy {
       max-width: none;
       margin: 0;
       font-family: var(--sans);
@@ -181,6 +182,20 @@
       color: var(--paper);
     }
 
+    .data-section {
+      background: var(--brick);
+      color: var(--paper);
+    }
+
+    .data-section .section-heading {
+      border-color: rgb(247 242 232 / 38%);
+    }
+
+    .data-section h2,
+    .data-section .data-copy {
+      color: var(--paper);
+    }
+
     .about-title {
       display: flex;
       align-items: center;
@@ -200,11 +215,13 @@
       color: var(--paper);
     }
 
-    .about-copy p {
+    .about-copy p,
+    .data-copy p {
       margin-bottom: 1.25rem;
     }
 
-    .about-copy p:last-child {
+    .about-copy p:last-child,
+    .data-copy p:last-child {
       margin-bottom: 0;
     }
 
@@ -221,9 +238,8 @@
     }
 
     .works-section .section-heading {
-      margin-bottom: 1.75rem;
-      border-bottom: 0;
-      border-color: rgb(236 213 172 / 38%);
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid rgb(236 213 172 / 38%);
     }
 
     .works-section h2 {
@@ -319,21 +335,12 @@
     }
 
     .skill-category {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
+      display: block;
       margin-bottom: 0.7rem;
       color: var(--olive);
       font-family: var(--sans);
       font-size: 1.35rem;
       line-height: 1.2;
-    }
-
-    .skill-icon {
-      width: 1.5rem;
-      height: 1.5rem;
-      flex: 0 0 auto;
-      color: var(--brick);
     }
 
     .contact-section {
@@ -381,6 +388,7 @@
     }
 
     .site-footer p {
+      max-width: 70rem;
       margin: 0;
     }
 
@@ -455,7 +463,8 @@
         margin-bottom: 1.75rem;
       }
 
-      .about-copy {
+      .about-copy,
+      .data-copy {
         font-size: 1.25rem;
       }
 
@@ -498,8 +507,9 @@
     </button>
     <nav class="site-nav" id="menu-principal" aria-label="Menu principal">
       <a href="#sobre">Sobre</a>
+      <a href="#dados-ia">Dados e IA</a>
       <a href="#habilidades">Habilidades</a>
-      <a href="#projetos">Projetos</a>
+      <a href="#projetos">Projetos universitários</a>
       <a href="#contato">Contato</a>
     </nav>
   </header>
@@ -522,6 +532,17 @@
       </div>
     </section>
 
+    <section class="content-section data-section" id="dados-ia" aria-labelledby="dados-ia-titulo">
+      <div class="section-heading">
+        <h2 id="dados-ia-titulo">Como eu trabalho com dados e IA</h2>
+      </div>
+      <div class="data-copy">
+        <p>Na minha rotina acadêmica e profissional, evito ao máximo o uso de inteligência artificial. Recorro à ferramenta apenas para otimizar tarefas operacionais sem ferir a ética jornalística, como criar roteiros de estudo, estruturar planejamentos de mídias sociais ou buscar informações muito específicas. O texto, a apuração e o olhar editorial continuam sendo exclusivamente meus.</p>
+        <p>Na disciplina de Programação e IA para Jornalismo na ESPM, aprendi a realizar a gestão, o cruzamento e a pesquisa de bases de dados de forma muito mais otimizada e precisa. Esse aprendizado também esteve alinhado às diretrizes do nosso acordo pedagógico, que regula o uso responsável da tecnologia na graduação, proíbe qualquer tipo de plágio ou geração automática de textos e reforça o rigor com a propriedade intelectual e a correção gramatical das entregas.</p>
+        <p>Como futura jornalista, o meu principal cuidado ético é a checagem rigorosa: jamais utilizo um dado ou informação gerada pela IA sem antes conferi-lo diretamente nas fontes e planilhas originais. Além da verificação factual, adoto outros princípios essenciais da ética jornalística no uso dessas ferramentas, como a transparência total com o leitor sobre como e em qual etapa a tecnologia foi aplicada, o respeito à privacidade e à proteção de dados sensíveis e a responsabilidade editorial integral sobre tudo o que assino. Para mim, a IA funciona apenas como um instrumento técnico de apoio à organização, nunca como substituta da apuração humana.</p>
+      </div>
+    </section>
+
     <section class="content-section" id="habilidades" aria-labelledby="habilidades-titulo">
       <div class="section-heading">
         <h2 class="section-title" id="habilidades-titulo">
@@ -534,38 +555,20 @@
       <div class="skills-layout">
         <ul class="skills-list">
           <li>
-            <span class="skill-category">
-              <svg class="skill-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="m14 4 6 6"></path>
-                <path d="M4 20 5.5 14.5 16 4a2.1 2.1 0 0 1 3 3L8.5 17.5 4 20Z"></path>
-                <path d="m13 7 4 4"></path>
-              </svg>
-              Editorial e cultural
-            </span>
+            <span class="skill-category">Editorial e cultural</span>
             Redação institucional e cultural, storytelling, apuração jornalística, condução de entrevistas, agenda cultural e tradução.
           </li>
           <li>
-            <span class="skill-category">
-              <svg class="skill-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
-                <path d="m10 9 5 3-5 3V9Z"></path>
-              </svg>
-              Audiovisual e acervo
-            </span>
+            <span class="skill-category">Audiovisual e acervo</span>
             Captação, edição e pós-produção de vídeo e som (Adobe Premiere Pro), tratamento de imagem (Photoshop, Lightroom), controle de qualidade e gestão de arquivos.
           </li>
           <li>
-            <span class="skill-category">
-              <svg class="skill-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 19V5"></path>
-                <path d="M4 19h17"></path>
-                <rect x="7" y="12" width="3" height="4" rx="0.5"></rect>
-                <rect x="13" y="9" width="3" height="7" rx="0.5"></rect>
-                <rect x="19" y="6" width="2" height="10" rx="0.5"></rect>
-              </svg>
-              Digital e gestão
-            </span>
+            <span class="skill-category">Digital e gestão</span>
             Estratégia de conteúdo, cronogramas editoriais, análise de métricas e Pacote Google Workspace / Microsoft Office.
+          </li>
+          <li>
+            <span class="skill-category">Dados e Investigação</span>
+            Jornalismo de dados e análise de bases públicas (Academy Awards Database, Kaggle, Anuário Brasileiro de Segurança Pública). Visualização de dados e criação de gráficos interativos (Datawrapper). Uso ético de IA generativa para apuração, filtragem e cruzamento de dados. Checagem de fatos (fact-checking), validação de fontes primárias e tratamento de planilhas.
           </li>
         </ul>
       </div>
@@ -573,7 +576,7 @@
 
     <section class="content-section works-section" id="projetos" aria-labelledby="projetos-titulo">
       <div class="section-heading">
-        <h2 id="projetos-titulo">Projetos</h2>
+        <h2 id="projetos-titulo">Projetos universitários</h2>
       </div>
       <div class="work-grid">
         <article class="work-card">
@@ -661,13 +664,7 @@
 
     <section class="content-section contact-section" id="contato" aria-labelledby="contato-titulo">
       <div class="section-heading">
-        <h2 class="section-title" id="contato-titulo">
-          <svg class="section-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="5" width="18" height="14" rx="1"></rect>
-            <path d="m3 7 9 6 9-6"></path>
-          </svg>
-          Contato
-        </h2>
+        <h2 id="contato-titulo">Contato</h2>
       </div>
       <div class="contact-details">
         <ul class="contact-links">
@@ -703,7 +700,9 @@
     </section>
   </main>
 
-  <footer class="site-footer"></footer>
+  <footer class="site-footer">
+    <p><strong>Nota de transparência sobre o uso de IA:</strong> Gemini foi utilizado em trabalhos acadêmicos como apoio à exploração, filtragem e cruzamento de bases de dados, além de checagem e revisão, sempre com validação nas fontes e planilhas originais. GitHub Copilot foi usado como apoio técnico na implementação e manutenção do código deste portfólio. Os textos autorais assinados por mim foram escritos por mim; reportagens em grupo foram produzidas coletivamente. Nenhum texto autoral foi gerado por IA, e a responsabilidade editorial é minha.</p>
+  </footer>
 
   <script>
     document.documentElement.classList.add("js");
