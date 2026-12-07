@@ -240,6 +240,86 @@
 
     .works-section h2 {
       color: var(--paper);
+      font-weight: 700;
+    }
+
+    #habilidades h2 {
+      font-weight: 700;
+    }
+
+    .timeline-section {
+      background: var(--brick);
+      color: var(--paper);
+    }
+
+    .timeline-section .section-heading {
+      margin-bottom: 2.5rem;
+      border-bottom: 0;
+    }
+
+    .timeline-section h2 {
+      color: var(--paper);
+      font-weight: 700;
+    }
+
+    .timeline-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-left: 0.55rem;
+      padding: 0 0 2.5rem 2.25rem;
+      border-left: 2px solid rgb(247 242 232 / 48%);
+    }
+
+    .timeline-item::before {
+      position: absolute;
+      top: 0.35rem;
+      left: -0.55rem;
+      width: 0.95rem;
+      height: 0.95rem;
+      border: 3px solid var(--brick);
+      border-radius: 50%;
+      background: var(--cream);
+      box-shadow: 0 0 0 1px var(--cream);
+      content: "";
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0;
+      border-left-color: transparent;
+    }
+
+    .timeline-role {
+      margin-bottom: 0.35rem;
+      color: var(--paper);
+      font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+      line-height: 1.2;
+    }
+
+    .timeline-date {
+      margin-bottom: 1rem;
+      color: var(--cream);
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .timeline-current {
+      display: inline-block;
+      margin-left: 0.55rem;
+      padding: 0.1rem 0.5rem;
+      border: 1px solid var(--cream);
+      font-size: 0.75rem;
+      line-height: 1.4;
+      vertical-align: 0.08rem;
+    }
+
+    .timeline-entry p:last-child {
+      max-width: 62rem;
+      margin-bottom: 0;
     }
 
     #habilidades .section-heading,
@@ -507,6 +587,7 @@
       <a href="#dados-ia">Dados e IA</a>
       <a href="#habilidades">Habilidades</a>
       <a href="#projetos">Projetos universitários</a>
+      <a href="#trajetoria">Trajetória</a>
       <a href="#contato">Contato</a>
     </nav>
   </header>
@@ -665,6 +746,51 @@
           </div>
         </article>
       </div>
+    </section>
+
+    <section class="content-section timeline-section" id="trajetoria" aria-labelledby="trajetoria-titulo">
+      <div class="section-heading">
+        <h2 id="trajetoria-titulo">Trajetória profissional</h2>
+      </div>
+      <ol class="timeline-list">
+        <li class="timeline-item">
+          <article class="timeline-entry">
+            <h3 class="timeline-role">MUBI Brasil: Social Media Intern</h3>
+            <p class="timeline-date">
+              <time datetime="2026-12">dez. 2026</time> – o momento
+              <span class="timeline-current">Cargo atual</span>
+            </p>
+            <p>Atuo na equipe de marketing da MUBI Brasil, em São Paulo, na produção de conteúdo criativo para redes sociais voltado à divulgação da programação e do catálogo de cinema independente e internacional da plataforma. Minhas responsabilidades incluem o corte e a edição de trechos de filmes, criação de peças digitais, suporte na interação com a comunidade, interlocução com parceiros externos, monitoramento de tendências e apoio às estratégias de marketing de conteúdo.</p>
+          </article>
+        </li>
+        <li class="timeline-item">
+          <article class="timeline-entry">
+            <h3 class="timeline-role">Artsoul: mídias sociais, agenda cultural e redação</h3>
+            <p class="timeline-date">
+              <time datetime="2024-11">nov. 2024</time> – <time datetime="2026-09">set. 2026</time>
+            </p>
+            <p>Atuei na comunicação digital da Artsoul, marketplace brasileiro de arte contemporânea, com foco na difusão de acervo e no engajamento do público. Minhas responsabilidades incluíam o planejamento e a execução das estratégias de redes sociais, a criação e edição de conteúdos audiovisuais, a gestão da agenda cultural, a redação de matérias e artigos para o blog da plataforma e a análise de métricas de campanhas.</p>
+          </article>
+        </li>
+        <li class="timeline-item">
+          <article class="timeline-entry">
+            <h3 class="timeline-role">Galeria Simões de Assis: assistente de mídias sociais</h3>
+            <p class="timeline-date">
+              <time datetime="2026-05">mai.</time> – <time datetime="2026-06">jun. 2026</time>
+            </p>
+            <p>Atuei como assistente de mídias sociais na Galeria Simões de Assis, dando suporte à equipe de comunicação na difusão da programação institucional e dos artistas representados. Minhas responsabilidades incluíam a captação e a edição de registros audiovisuais, além da produção de conteúdos editoriais para a divulgação de exposições.</p>
+          </article>
+        </li>
+        <li class="timeline-item">
+          <article class="timeline-entry">
+            <h3 class="timeline-role">Mistika Post: assistente de lab. de imagem e som</h3>
+            <p class="timeline-date">
+              <time datetime="2023-11">nov. de 2023</time> – <time datetime="2025-03">mar. 2025</time>
+            </p>
+            <p>Atuei como assistente de laboratório de imagem e som na Mistika Post, integrando fluxos de pós-produção audiovisual para grandes produtoras e plataformas de streaming. Minhas responsabilidades incluíam a gestão de ativos digitais, a catalogação e organização rigorosa de acervos, a preparação de materiais para edição e o controle técnico de qualidade.</p>
+          </article>
+        </li>
+      </ol>
     </section>
 
     <section class="content-section contact-section" id="contato" aria-labelledby="contato-titulo">
