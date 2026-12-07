@@ -221,6 +221,8 @@
     }
 
     .works-section .section-heading {
+      margin-bottom: 1.75rem;
+      border-bottom: 0;
       border-color: rgb(236 213 172 / 38%);
     }
 
@@ -252,6 +254,14 @@
       aspect-ratio: 4 / 3;
       object-fit: cover;
       background: var(--sage);
+    }
+
+    .work-chart {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border: 0;
+      background: var(--paper);
     }
 
     .work-copy {
@@ -563,20 +573,14 @@
 
     <section class="content-section works-section" id="projetos" aria-labelledby="projetos-titulo">
       <div class="section-heading">
-        <h2 class="section-title" id="projetos-titulo">
-          <svg class="section-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 6h7l2 2h9v11H3z"></path>
-            <path d="M3 9h18"></path>
-          </svg>
-          Projetos
-        </h2>
+        <h2 id="projetos-titulo">Projetos</h2>
       </div>
       <div class="work-grid">
         <article class="work-card">
           <img src="imagens/Imagem1.png" alt="Arte de O Legado de um Sobrenome de Peso exibida em uma televisão antiga.">
           <div class="work-copy">
             <h3 class="work-title">O Legado de um Sobrenome de Peso</h3>
-            <p class="work-description">Reportagem em formato de áudio vencedora 29º Congresso de Ciências da Comunicação na Região Sudeste</p>
+            <p class="work-description">Reportagem em formato de áudio vencedora 29º Congresso de Ciências da Comunicação na Região Sudeste (Intercom Sudeste, categoria Reportagem e Áudio/Radiojornalismo).</p>
             <a class="work-link" href="https://www.youtube.com/watch?v=fBwAP9PX2Uw&amp;t=25s" target="_blank" rel="noopener noreferrer" aria-label="Ouvir O Legado de um Sobrenome de Peso no YouTube">Ouvir reportagem <span aria-hidden="true">↗</span></a>
           </div>
         </article>
@@ -596,6 +600,24 @@
             <h3 class="work-title">De porteiro a guardião do Edifício Martinelli: a história de Edison Cabral</h3>
             <p class="work-description">Grande reportagem sobre um homem que é apaixonado e trabalha há muitos anos no Edifício Martinelli</p>
             <a class="work-link" href="https://jornalismosp.espm.edu.br/de-porteiro-a-guardiao-do-edificio-martinelli-a-historia-de-edison-cabral/" target="_blank" rel="noopener noreferrer" aria-label="Ler De porteiro a guardião do Edifício Martinelli: a história de Edison Cabral">Ler reportagem <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <iframe class="work-chart" title="Gráfico interativo sobre mulheres indicadas ao Oscar de Melhor Direção" src="https://datawrapper.dwcdn.net/nv34I/2/" loading="lazy" scrolling="no"></iframe>
+          <div class="work-copy">
+            <h3 class="work-title">Em quase um século de Oscar, 54% das indicações de mulheres à direção se concentram nos anos 2020</h3>
+            <p class="work-description">Para uma avaliação de Programação e IA para Jornalismo na ESPM, investiguei a assimetria de gênero na categoria de Melhor Direção do Oscar entre 1927 e 2025. Cruzando os dados do Academy Awards Database e do Kaggle com apoio crítico de IA generativa e checagem direta na fonte, identifiquei que 54% das indicações femininas se concentram nos anos 2020. A partir disso, redigi uma reportagem autoral acompanhada de um gráfico interativo desenvolvido no Datawrapper para ilustrar esse contraste histórico.</p>
+            <a class="work-link" href="reportagens/oscar-mulheres-direcao.html">Ler reportagem <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <img src="imagens/feminicidios.png" alt="Silhueta de uma mão levantada atrás de um vidro fosco azul-claro.">
+          <div class="work-copy">
+            <h3 class="work-title">Brasil bate recorde de feminicídios em 2025 na contramão da queda geral de homicídios</h3>
+            <p class="work-description">Em grupo na disciplina de Programação e IA para Jornalismo da ESPM, investiguei os dados do Anuário Brasileiro de Segurança Pública 2026 com apoio crítico de IA generativa e checagem manual nas planilhas originais. Cruzamos os indicadores de violência doméstica com os homicídios gerais e identificamos que, enquanto as mortes violentas intencionais caíram no país, o Brasil bateu o recorde histórico de feminicídios em 2025, acompanhado pela escalada de casos de stalking e violência psicológica. A partir desse levantamento, redigimos uma reportagem autoral detalhando a dinâmica desse ciclo de violência de gênero.</p>
+            <a class="work-link" href="reportagens/feminicidios-2025.html">Ler reportagem <span aria-hidden="true">↗</span></a>
           </div>
         </article>
       </div>
