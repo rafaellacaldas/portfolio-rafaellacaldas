@@ -163,8 +163,10 @@
       max-width: none;
       margin: 0;
       font-family: var(--sans);
-      font-size: clamp(1.25rem, 2.3vw, 1.85rem);
-      line-height: 1.55;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.65;
+      text-align: justify;
     }
 
     .about-section {
@@ -188,6 +190,8 @@
     }
 
     .data-section .section-heading {
+      margin-bottom: 1.75rem;
+      border-bottom: 0;
       border-color: rgb(247 242 232 / 38%);
     }
 
@@ -200,12 +204,7 @@
       display: flex;
       align-items: center;
       gap: 0.65rem;
-    }
-
-    .section-title {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
+      font-weight: 700;
     }
 
     .about-icon {
@@ -225,11 +224,8 @@
       margin-bottom: 0;
     }
 
-    .section-icon {
-      width: 1.5rem;
-      height: 1.5rem;
-      flex: 0 0 auto;
-      color: var(--brick);
+    .data-section h2 {
+      font-weight: 700;
     }
 
     .works-section {
@@ -239,15 +235,21 @@
 
     .works-section .section-heading {
       margin-bottom: 2.5rem;
-      border-bottom: 1px solid rgb(236 213 172 / 38%);
+      border-bottom: 0;
     }
 
     .works-section h2 {
       color: var(--paper);
     }
 
-    .works-section .section-icon {
-      color: var(--cream);
+    #habilidades .section-heading,
+    .contact-section .section-heading {
+      margin-bottom: 1.75rem;
+      border-bottom: 0;
+    }
+
+    #habilidades .section-icon {
+      display: none;
     }
 
     .work-grid {
@@ -463,11 +465,6 @@
         margin-bottom: 1.75rem;
       }
 
-      .about-copy,
-      .data-copy {
-        font-size: 1.25rem;
-      }
-
       .work-grid,
       .skills-list {
         grid-template-columns: 1fr;
@@ -521,7 +518,7 @@
           <svg class="about-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor">
             <path d="m12 2.5 2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.31l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5Z"></path>
           </svg>
-          Sobre mim
+          Sobre
         </h2>
       </div>
       <div class="about-copy">
@@ -567,8 +564,16 @@
             Estratégia de conteúdo, cronogramas editoriais, análise de métricas e Pacote Google Workspace / Microsoft Office.
           </li>
           <li>
-            <span class="skill-category">Dados e Investigação</span>
-            Jornalismo de dados e análise de bases públicas (Academy Awards Database, Kaggle, Anuário Brasileiro de Segurança Pública). Visualização de dados e criação de gráficos interativos (Datawrapper). Uso ético de IA generativa para apuração, filtragem e cruzamento de dados. Checagem de fatos (fact-checking), validação de fontes primárias e tratamento de planilhas.
+            <span class="skill-category">Dados e investigação</span>
+            Jornalismo de dados, análise e tratamento de planilhas, visualização interativa (Datawrapper), uso ético de IA generativa na apuração e checagem de fatos (fact-checking) em fontes primárias.
+          </li>
+          <li>
+            <span class="skill-category">Assessoria e relacionamento</span>
+            Relacionamento com a imprensa e influenciadores, curadoria de mailing, produção de releases, newsletters institucionais (Mailchimp) e apoio à produção de eventos culturais.
+          </li>
+          <li>
+            <span class="skill-category">Web e programação</span>
+            Noções de HTML e CSS para estruturação de páginas independentes (Neocities), coleta e análise básica de dados com Python e uso crítico de IA generativa.
           </li>
         </ul>
       </div>
